@@ -1,5 +1,3 @@
-# Easy Computer Manager Integration Wiki
-
 ## Welcome to the Easy Computer Manager Integration Wiki!
 
 ### Overview
@@ -10,13 +8,13 @@ The Easy Computer Manager Integration for Home Assistant provides a comprehensiv
 
 If you're new to the Easy Computer Manager Integration, here are some essential resources to help you get started:
 
-1. [Installation Guide](installation_guide): Learn how to install and set up the Easy Computer Manager Integration in your Home Assistant environment.
+1. [Installation Guide](installation-guide): Learn how to install and set up the Easy Computer Manager Integration in your Home Assistant environment.
 
-2. [Configuration](configuration_guide): Dive into the configuration options available for the integration to tailor it to your specific needs.
+2. [Configuration](configuration-guide): Dive into the configuration options available for the integration to tailor it to your specific needs.
 
 ### Services
 
-Explore the range of services offered by the Easy Computer Manager Integration by going through the [Services Page](link_to_services_guide).
+Explore the range of services offered by the Easy Computer Manager Integration by going through the [Services Page](services).
 
 ### Troubleshooting
 
